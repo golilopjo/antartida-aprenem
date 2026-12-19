@@ -44,7 +44,6 @@
       : points.length + ' centres participants · Blau: escola · Taronja: institut';
   } else {
     map.fitBounds([[40.5, 0.15], [42.9, 3.35]]);
-    status.textContent = en ? 'Schools will appear here as they join.'
-      : 'Els centres apareixeran aquí a mesura que es confirmi la participació.';
+    status.textContent = '';
   }
 })();
