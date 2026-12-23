@@ -3,6 +3,7 @@
   if (!element) return;
   const status = document.getElementById('map-status');
   const en = document.documentElement.lang === 'en';
+  const es = document.documentElement.lang === 'es';
   if (!window.L) {
     status.textContent = en ? 'Map unavailable.' : 'Mapa no disponible.';
     return;
@@ -82,7 +83,9 @@
     map.on('zoomend resize', positionMarkers);
     status.textContent = en
       ? points.length + ' participating schools · Blue: school · Orange: secondary school'
-      : points.length + ' centres participants · Blau: escola · Taronja: institut';
+      : es
+        ? points.length + ' centros participantes · Azul: escuela · Naranja: instituto'
+        : points.length + ' centres participants · Blau: escola · Taronja: institut';
   } else {
     map.fitBounds([[40.5, 0.15], [42.9, 3.35]]);
     status.textContent = '';
