@@ -1,0 +1,7 @@
+﻿centre_code,timestamp,tz,variable,value,unit,context,method,qc,source
+HESP-REFERENCE,2026-02-07T00:00:04,unknown,air_temperature,15.49,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset
+HESP-REFERENCE,2026-02-07T04:00:04,unknown,air_temperature,13.59,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset
+HESP-REFERENCE,2026-02-07T08:00:04,unknown,air_temperature,11.52,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset
+HESP-REFERENCE,2026-02-07T12:00:04,unknown,air_temperature,12.75,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset
+HESP-REFERENCE,2026-02-07T16:00:05,unknown,air_temperature,13.48,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset
+HESP-REFERENCE,2026-02-07T20:00:05,unknown,air_temperature,13.81,degC,ship; near Punta Arenas at start of file,Hesperides CSV subset; six selected readings,unreviewed,public_dataset

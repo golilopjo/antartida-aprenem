@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="850" viewBox="0 0 720 850" role="img" aria-labelledby="tit desc" xml:lang="en">
+<title id="tit">PRIMARY · YEARS 1–2 · The explorer penguin’s message</title>
+<desc id="desc">PRIMARY · YEARS 1–2; The explorer penguin’s message; 1. Explore ice: Run a test; 2. Measure and locate: Thermometers and maps; 3. Messenger robot: Make a postcard; Codey Rocky · mBlock; SPIKE (optional); Talking circle · languages · school network</desc>
+<rect width="720" height="850" rx="22" fill="#FFFFFF"/><rect x="1" y="1" width="718" height="848" rx="22" fill="none" stroke="#D0E6E9" stroke-width="2"/>
+<path d="M22 0H698Q720 0 720 22V12H0V22Q0 0 22 0Z" fill="#146D76"/>
+<text x="32" y="40" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#146D76" letter-spacing="1.2">ANTARCTICA AT SCHOOL</text>
+<text x="32" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#133C52" >PRIMARY · YEARS 1–2</text>
+<text x="32" y="115" font-family="DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="700" fill="#133C52" >The explorer penguin’s</text>
+<text x="32" y="163" font-family="DejaVu Sans, Arial, sans-serif" font-size="42" font-weight="700" fill="#133C52" >message</text>
+<rect x="26" y="184" width="668" height="128" rx="17" fill="#E8F4F5" stroke="#D0E6E9" stroke-width="1.5"/>
+<rect x="26" y="194" width="6" height="108" rx="3" fill="#146D76"/>
+<circle cx="101" cy="248" r="48" fill="#FFFFFF"/>
+<g transform="translate(57 204)" color="#146D76"><g stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M17 25 43 12 69 25 69 58 43 73 17 58Z" fill="#FFF" fill-opacity=".72"/><path d="M17 25 43 40 69 25 M43 40V73"/><path d="M32 19 58 34" stroke-opacity=".6"/></g></g>
+<circle cx="53" cy="202" r="15" fill="#146D76"/><text x="53" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="164" y="237" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="700" fill="#133C52" >Explore ice</text>
+<text x="164" y="273" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" fill="#264955" >Run a test</text>
+<rect x="26" y="328" width="668" height="128" rx="17" fill="#EAF1F8" stroke="#D0E6E9" stroke-width="1.5"/>
+<rect x="26" y="338" width="6" height="108" rx="3" fill="#386C92"/>
+<circle cx="101" cy="392" r="48" fill="#FFFFFF"/>
+<g transform="translate(57 348)" color="#386C92"><g stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M27 51V18a8 8 0 0 1 16 0v33a14 14 0 1 1-16 0Z" fill="#FFF"/><path d="M35 32v28" stroke-width="6"/><circle cx="35" cy="64" r="5" fill="currentColor"/><path d="M43 23h7m-7 10h7m-7 10h7"/><path d="M54 23l12-5 12 5v41l-12-5-12 5V23Z" fill="#FFF"/><path d="M66 18v41"/><circle cx="66" cy="37" r="4" fill="currentColor"/></g></g>
+<circle cx="53" cy="346" r="15" fill="#386C92"/><text x="53" y="352" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="164" y="381" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="700" fill="#133C52" >Measure and locate</text>
+<text x="164" y="417" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" fill="#264955" >Thermometers and maps</text>
+<rect x="26" y="472" width="668" height="128" rx="17" fill="#FAF1E3" stroke="#D0E6E9" stroke-width="1.5"/>
+<rect x="26" y="482" width="6" height="108" rx="3" fill="#A66A2E"/>
+<circle cx="101" cy="536" r="48" fill="#FFFFFF"/>
+<g transform="translate(57 492)" color="#A66A2E"><g stroke="currentColor" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round" fill="none"><rect x="17" y="24" width="54" height="43" rx="8" fill="#FFF"/><path d="M44 24V14M38 14h12M16 40H9v13h7m55-13h8v13h-8"/><circle cx="33" cy="42" r="4" fill="currentColor"/><circle cx="55" cy="42" r="4" fill="currentColor"/><path d="M36 55h16M27 67v8M61 67v8"/><path d="M12 14H29m-8-7 8 7-8 7" stroke-width="2.8"/></g></g>
+<circle cx="53" cy="490" r="15" fill="#A66A2E"/><text x="53" y="496" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="164" y="525" font-family="DejaVu Sans, Arial, sans-serif" font-size="31" font-weight="700" fill="#133C52" >Messenger robot</text>
+<text x="164" y="561" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" font-weight="400" fill="#264955" >Make a postcard</text>
+<rect x="26" y="622" width="668" height="115" rx="16" fill="#E8F4F5"/>
+<text x="48" y="653" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#146D76" letter-spacing="1.1">TOOLS AND MATERIALS</text>
+<text x="48" y="690" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#133C52" >Codey Rocky · mBlock</text>
+<text x="48" y="721" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" fill="#133C52" >SPIKE (optional)</text>
+<path d="M32 767H688" stroke="#D0E6E9" stroke-width="2"/>
+<g transform="translate(36 780)" fill="#146D76"><circle cx="12" cy="7" r="5"/><circle cx="27" cy="7" r="5"/><path d="M2 22q10-14 20 0m-5 0q10-14 20 0" fill="none" stroke="#146D76" stroke-width="3" stroke-linecap="round"/></g>
+<text x="82" y="808" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="400" fill="#133C52" >Talking circle · languages · school network</text>
+</svg>

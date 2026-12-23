@@ -15,3 +15,27 @@ header{position:sticky;top:0;z-index:1000;background:#faf9f4;box-shadow:0 2px 12
 .levels a:focus-visible { outline: 3px solid #006cb7; outline-offset: -3px; }
 @media (max-width: 1050px) { .cards.levels { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .cards.levels { grid-template-columns: 1fr; } }
+
+/* Activity materials: six levels and shared resources */
+.cards.levels{grid-template-columns:repeat(3,minmax(0,1fr))}
+.levels .level-heading{height:auto}
+.levels .level-content{padding:0 16px 18px;display:flex;flex-direction:column;flex:1}
+.level-content small{color:#426663}
+.level-content p{margin:8px 0 16px}
+.material-links{display:flex;gap:8px;flex-wrap:wrap}
+.level-content .material-links{margin-top:auto;flex-direction:column;align-items:stretch}
+.material-link,.levels .material-link{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:44px;height:auto;padding:10px 14px;border:1px solid #477479;border-radius:6px;color:#174f61;background:#fff;font-size:15px;font-weight:650;text-decoration:none}
+.material-primary,.levels .material-primary{background:#174f61;color:#fff;border-color:#174f61}
+.material-link:hover,.levels .material-link:hover{text-decoration:underline}
+.shared-resources{margin-top:30px;padding:24px;border:1px solid #b6cccd;border-radius:10px;background:#f8fbfa}
+.shared-resources h2,.shared-resources h3{font-size:clamp(25px,3vw,36px)}
+.activity-page{background:#e2eeed}
+.back-link{display:inline-block;margin-bottom:24px;font-weight:650}
+.activity-intro{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center}
+.activity-intro h1{font-size:clamp(42px,6vw,78px)}
+.activity-photo{width:100%;aspect-ratio:1.6;object-fit:cover;border-radius:10px}
+.infographic-preview{margin:32px auto;max-width:760px;text-align:center}
+.infographic-preview img{display:block;width:100%;height:auto;border-radius:8px;background:#fff;box-shadow:0 5px 22px #12364012}
+.infographic-preview figcaption{font-size:14px;color:#49646c;margin-top:8px}
+@media(max-width:900px){.cards.levels{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards.levels,.activity-intro{grid-template-columns:1fr}}
